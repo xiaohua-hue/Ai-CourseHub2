@@ -221,3 +221,39 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# 数据库（绝不进 Git，每人本地用 seed.py 重建）
+*.db
+*.sqlite
+*.sqlite3
+
+# 环境变量与密钥
+.env
+.env.*
+*.pem
+*.key
+
+# 前端
+node_modules/
+dist/
+.vite/
+*.local
+
+# 编辑器与系统
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# 演示产物（可选，需要留档时手动 git add -f）
+# demo-video/
+# screenshots/
